@@ -1,0 +1,14 @@
+{
+  "MEN": [
+    "../media/braclete/images/MEN/IMG_0031.png",
+    "../media/braclete/images/MEN/IMG_0170.png",
+    "../media/braclete/images/MEN/IMG_0205.png",
+    "../media/braclete/images/MEN/IMG_0222.png"
+  ],
+  "Woman": [
+    "../media/braclete/images/woman/IMG_0054.png",
+    "../media/braclete/images/woman/IMG_0066.png",
+    "../media/braclete/images/woman/IMG_0152.png",
+    "../media/braclete/images/woman/IMG_0228.png"
+  ]
+}
